@@ -1,0 +1,6 @@
+{
+  "n_cells_designed": 24,
+  "n_cells_with_data": 24,
+  "bonferroni_alpha": 0.004166666666666667,
+  "note": "Decision rule per PREREGISTRATION.md section 8 -- a scenario survives only if p < bonferroni_alpha on >=2/3 bundles AND >=2/4 instruments with consistent effect sign."
+}
